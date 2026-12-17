@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # Keerthika Aruldass - React Portfolio
 
 ## Run locally
@@ -9,3 +10,6 @@
 To create a production build, run `npm run build`. Preview it with `npm run preview`.
 
 Before publishing, update the email link in `src/App.jsx` and replace the illustrated concept previews in the Work section with finished portfolio renders if available.
+=======
+# portfolio
+>>>>>>> f73694a63225c29cccf8277fbd5863ee6e121e18
