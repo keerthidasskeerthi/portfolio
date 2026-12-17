@@ -1,6 +1,6 @@
 import React, { useEffect, useState } from "react";
 
-const portrait = "/assets/keerthika-profile.jpg";
+const portrait = `${import.meta.env.BASE_URL}assets/keerthika-profile.jpg`;
 
 function Brand({ footer = false }) {
   return (
@@ -207,8 +207,8 @@ function Contact() {
       <p className="eyebrow">HAVE A CHARACTER IN MIND?</p>
       <h2 id="contact-title">Let’s make<br /><em>something memorable.</em></h2>
       <p className="contact-copy">Open to creative conversations, new ideas, and making lovely things together.</p>
-      <a className="button button-lime contact-button" href="mailto:?subject=Let%E2%80%99s%20make%20something%20memorable">Start a conversation <span aria-hidden="true">↗</span></a>
-      <p className="contact-hint">Add your email address to this button before publishing.</p>
+      <a className="button button-lime contact-button" href="https://github.com/keerthidasskeerthi" target="_blank" rel="noreferrer">Start a conversation <span aria-hidden="true">↗</span></a>
+      <p className="contact-hint">Find me on GitHub and say hello.</p>
     </section>
   );
 }
